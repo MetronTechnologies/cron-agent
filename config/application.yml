@@ -1,0 +1,30 @@
+server:
+  port: 8085
+cron:
+  dispatcher:
+    settlement: 0 30 17 * * ?
+    performance:
+
+file-path:
+  settlement-report:
+  performance-report:
+
+fidelity:
+  authorization:
+  url:
+
+datasource:
+  mssql:
+    username: sa
+    url: jdbc:sqlserver://localhost:1433;databaseName=moneytor
+    password: #235711131719Adrian
+    driver-class-name: com.microsoft.sqlserver.jdbc.SQLServerDriver
+
+queries:
+  shared:
+  settlement-dispatcher:
+    acquired-pos-merchant-settlement-report-frequency: select
+    settlement-account-number: select
+    archived-pos-settlement-transactions:
+
+  performance-dispatcher:
